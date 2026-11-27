@@ -1,0 +1,26 @@
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan" style="color:#024724">mvvm Connector — the factory agent for Odoo Manufacturing</h2>
+    <h3 class="oe_slogan">Try every change on your factory before you adopt it</h3>
+    <p class="oe_mt32">
+      <b>mvvm</b> (وكيل المصنع) is a factory and warehouse planning platform with a simulation lab, decisions with evidence,
+      a SIRI readiness assessment and <b>Meem</b>, an AI industrial engineer you can write to or talk to.
+      This module links your Odoo to mvvm in one click, read-only.
+    </p>
+    <h3>What it does</h3>
+    <ul>
+      <li>Adds the group <b>mvvm read access</b>: read-only rights on work centres, operations, bills of materials, manufacturing and work orders, time tracking and loss reasons, scrap, products, stock and reorder points.</li>
+      <li>Adds an <b>mvvm</b> menu for administrators with one button, <b>Connect mvvm now</b>. It creates the user <b>mvvm Connector</b> (no password, read-only), an API key for it, and sends them to mvvm from your Odoo server. You confirm the link in mvvm.</li>
+      <li>mvvm then reads every hour: work centres become production lines; finished work orders, scrap and time losses give plan vs actual, good units and downtime with its main reason; reorder points under their minimum raise material alerts.</li>
+    </ul>
+    <h3>Safe by design</h3>
+    <ul>
+      <li>Only <code>search_read</code>, <code>search_count</code>, <code>read</code> and <code>fields_get</code>. The user cannot create, change or delete anything.</li>
+      <li>The key travels server to server; the browser only carries a sealed ticket that expires in 30 minutes. mvvm keeps the key encrypted. Unlink in mvvm deletes it; delete the user in Odoo to revoke it.</li>
+      <li>On Odoo Enterprise the new internal user counts towards your subscription's users.</li>
+    </ul>
+    <h3>ما يسويه بالعربي</h3>
+    <p dir="rtl" style="text-align:right">يربط أودو مع mvvm وكيل المصنع بضغطة وحدة وللقراءة فقط: مراكز العمل تصير خطوط إنتاج، وأوامر العمل والهالك والتوقفات تعطيك المخطط مقابل الفعلي وأسباب التوقف، ونقاط إعادة الطلب ترفع تنبيه مواد. وبعدها تجرّب أي تغيير في مختبر المحاكاة قبل ما تعتمده.</p>
+    <p class="oe_mt32">Website: <a href="https://mvvm.cloud">mvvm.cloud</a> · Support: <a href="mailto:mzamkah@mvvm.cloud">mzamkah@mvvm.cloud</a></p>
+  </div>
+</section>
