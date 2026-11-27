@@ -1,0 +1,18 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mvvm_mrp_workcenter,mvvm.read mrp.workcenter,mrp.model_mrp_workcenter,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_routing_workcenter,mvvm.read mrp.routing.workcenter,mrp.model_mrp_routing_workcenter,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_bom,mvvm.read mrp.bom,mrp.model_mrp_bom,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_bom_line,mvvm.read mrp.bom.line,mrp.model_mrp_bom_line,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_production,mvvm.read mrp.production,mrp.model_mrp_production,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_workorder,mvvm.read mrp.workorder,mrp.model_mrp_workorder,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_workcenter_productivity,mvvm.read mrp.workcenter.productivity,mrp.model_mrp_workcenter_productivity,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_workcenter_productivity_loss,mvvm.read mrp.workcenter.productivity.loss,mrp.model_mrp_workcenter_productivity_loss,group_mvvm_read,1,0,0,0
+access_mvvm_mrp_workcenter_productivity_loss_type,mvvm.read mrp.workcenter.productivity.loss.type,mrp.model_mrp_workcenter_productivity_loss_type,group_mvvm_read,1,0,0,0
+access_mvvm_product_template,mvvm.read product.template,product.model_product_template,group_mvvm_read,1,0,0,0
+access_mvvm_product_product,mvvm.read product.product,product.model_product_product,group_mvvm_read,1,0,0,0
+access_mvvm_product_category,mvvm.read product.category,product.model_product_category,group_mvvm_read,1,0,0,0
+access_mvvm_stock_location,mvvm.read stock.location,stock.model_stock_location,group_mvvm_read,1,0,0,0
+access_mvvm_stock_quant,mvvm.read stock.quant,stock.model_stock_quant,group_mvvm_read,1,0,0,0
+access_mvvm_stock_move,mvvm.read stock.move,stock.model_stock_move,group_mvvm_read,1,0,0,0
+access_mvvm_stock_scrap,mvvm.read stock.scrap,stock.model_stock_scrap,group_mvvm_read,1,0,0,0
+access_mvvm_stock_warehouse_orderpoint,mvvm.read stock.warehouse.orderpoint,stock.model_stock_warehouse_orderpoint,group_mvvm_read,1,0,0,0

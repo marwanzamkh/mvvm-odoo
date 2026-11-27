@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_mvvm_connect" model="ir.actions.act_url">
+        <field name="name">Connect to mvvm</field>
+        <field name="url">/mvvm/connect</field>
+        <field name="target">new</field>
+    </record>
+    <menuitem id="menu_mvvm_root" name="mvvm" sequence="96" groups="base.group_system"
+              web_icon="mvvm_connector,static/description/icon.png" action="action_mvvm_connect"/>
+</odoo>
